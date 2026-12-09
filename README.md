@@ -24,7 +24,7 @@
 ```bash
 # 起服务（本机无 nvcc，必须关掉 FlashInfer 采样器，否则它去 JIT 编 kernel 直接崩）
 VLLM_USE_FLASHINFER_SAMPLER=0 ~/venvs/vllm/bin/vllm serve \
-  /home/liuzewen/models/Qwen3-4B-AWQ \
+  ~/models/Qwen3-4B-AWQ \
   --served-model-name Qwen3-4B-AWQ --host 127.0.0.1 --port 8123 \
   --max-model-len 2048 --gpu-memory-utilization 0.90 \
   --enforce-eager --disable-log-requests
